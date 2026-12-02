@@ -14,7 +14,7 @@ Overheard at a Cordon campfire, real lines from real play:
 >
 > "Тихо, начальник. Хуже, когда весело." *(It's quiet, boss. Worse when it gets lively.)*
 
-**[Discord](https://discord.gg/3eW24mW9a)** for help and feedback · **[YouTube](https://www.youtube.com/@fpvova7189)** for gameplay
+**[Discord](https://discord.gg/yTfVgx99EM)** for help and feedback · **[YouTube](https://www.youtube.com/@fpvova7189)** for gameplay
 
 [The idea](#the-idea) · [What it does](#what-it-does) · [Install](#install) · [FAQ](#faq) · [Troubleshooting](#troubleshooting) · [Plans](#plans)
 
@@ -140,7 +140,7 @@ Yep. They're armed men in a lawless Zone and talk like it. It's a game for adult
 - **They talk too much or too little.** Switch the preset in Preferences.
 - **A server on another PC isn't found.** Check the address and let the server through that PC's firewall.
 - **Logs.** The server logs to `server\logs`, the game to `appdata\logs` (the newest `xray_*.log` after a crash). The Assistant can read them for you, and MCM has a shortcut to the logs folder.
-- **Still stuck?** Ask on [Discord](https://discord.gg/3eW24mW9a) and attach the logs.
+- **Still stuck?** Ask on [Discord](https://discord.gg/yTfVgx99EM) and attach the logs.
 
 The launcher tells you when a new version is out; press **Update**. Your files in `stalker_anomaly\` stay, with a backup of anything an update replaces. To uninstall, use the launcher; your settings and the stalkers' memory stay in the server folder.
 
