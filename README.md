@@ -14,7 +14,7 @@ Overheard at a Cordon campfire, real lines from real play:
 >
 > "Тихо, начальник. Хуже, когда весело." *(It's quiet, boss. Worse when it gets lively.)*
 
-**[Discord](https://discord.gg/yTfVgx99EM)** for help and feedback · **[YouTube](https://www.youtube.com/@fpvova7189)** for gameplay
+**[Discord](https://discord.gg/yTfVgx99EM)** for help and feedback · **[YouTube](https://www.youtube.com/@fpvova7189)** for gameplay · **[Boosty](https://boosty.to/llm_life)** and **[Ko-fi](https://ko-fi.com/fpvova)** to support it
 
 [The idea](#the-idea) · [What it does](#what-it-does) · [Install](#install) · [FAQ](#faq) · [Troubleshooting](#troubleshooting) · [Plans](#plans)
 
