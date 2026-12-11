@@ -12,7 +12,7 @@ Overheard at a Cordon campfire, real lines from real play:
 >
 > "Тихо, начальник. Хуже, когда весело." *(It's quiet, boss. Worse when it gets lively.)*
 
-**[Discord](https://discord.gg/yTfVgx99EM)** and **[Telegram](https://t.me/+L9rOn_NPSpE4MWI0)** for help and feedback · **[YouTube](https://www.youtube.com/@fpvova7189)** for gameplay
+**[Discord](https://discord.gg/yTfVgx99EM)** and **[Telegram](https://t.me/+L9rOn_NPSpE4MWI0)** for help and feedback · **[YouTube](https://www.youtube.com/@fpvova7189)** for gameplay · **[ModDB](https://www.moddb.com/mods/stalker-anomaly/addons/llm-life-the-most-alive-natural-ai-npcs-you-can-get-right-now)** to rate and comment
 
 [The idea](#the-idea) · [What it does](#what-it-does) · [Install](#install) · [FAQ](#faq) · [Troubleshooting](#troubleshooting) · [Plans](#plans)
 
